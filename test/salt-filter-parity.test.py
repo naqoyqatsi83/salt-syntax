@@ -147,7 +147,7 @@ CASES = {
     "base64_encode": [(["hello"], {})], "base64_decode": [(["aGVsbG8="], {})],
     "md5": [(["x"], {})], "sha1": [(["x"], {})], "sha256": [(["x"], {})], "sha512": [(["x"], {})],
     "hmac": [(["msg", "key", "bad"], {})], "hmac_compute": [(["msg", "key"], {})],
-    "path_join": [(["/a", "b", "/c"], {}), (["a/./b", "../c"], {})],
+    "path_join": [(["/a", "b", "/c"], {}), (["a/./b", "../c"], {}), (["/srv", "../../etc/passwd"], {}), (["/srv", ".."], {}), (["/srv", "/../x", "y/../../z"], {})],
     "yaml_dquote": [(['he said "hi" «x»'], {})], "yaml_squote": [(["it's"], {})],
     "yaml_encode": [(["text"], {}), ([5], {}), ([True], {}), ([None], {})],
     "to_entries": [([{"a": 1}], {}), ([["x"]], {}), (["nope"], {})],

@@ -12,6 +12,14 @@ section in [AGENTS.md](AGENTS.md) for how work flows from issue to
 Changes land here as they're merged to `develop`, then move under a
 version heading when that state gets tagged and merged to `main`.
 
+### Changed
+- Pinned to Salt **3006.31** / **3008.6**. No state module changed since
+  3006.28 / 3008.3, so completion, hover and checks stay as they were; the
+  preview's `path_join` filter now drops leading `..` from every part after
+  the first, as Salt's does since these releases (CVE-2026-47799):
+  `'a/./b' | path_join('../c')` gives `a/b/c`, not `a/c`.
+  [#80](https://github.com/naqoyqatsi83/salt-syntax/issues/80)
+
 ## [0.15.0] - 2026-10-03
 
 ### Added

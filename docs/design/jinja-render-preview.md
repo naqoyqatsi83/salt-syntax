@@ -231,7 +231,7 @@ Limits:
 ## Coverage of Salt's failure modes
 
 Researched against Salt's own source at the tags the extension's datasets
-are pinned to — **v3006.28** (LTS) and **v3008.3** — rather than from
+are pinned to — **v3006.31** (LTS) and **v3008.6** — rather than from
 memory. A render in Salt fails in one of three stages; this is what the
 preview catches of each, per version. Rules that differ between 3006 and
 3008 follow `saltSyntax.saltVersion` and use that version's exact

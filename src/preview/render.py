@@ -1843,7 +1843,15 @@ def _path_join(*parts, **kwargs):
     root = parts.pop(0)
     if not parts:
         return posixpath.normpath(root)
-    return posixpath.normpath(posixpath.join(root, *[p.lstrip("/") for p in parts]))
+    stripped = []
+    for p in parts:
+        # 3006.31 / 3008.6 (CVE-2026-47799): leading ".." components are
+        # dropped too, so a later part can't climb above the root.
+        comps = p.lstrip("/").replace("\\", "/").split("/")
+        while comps and comps[0] == "..":
+            comps.pop(0)
+        stripped.append("/".join(comps) if comps else ".")
+    return posixpath.normpath(posixpath.join(root, *stripped))
 
 
 def _from_entries(entries):

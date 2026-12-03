@@ -43,7 +43,10 @@ rest of this file stays current.
   3006.28's exact-first `filter_by` (#77) and Salt's per-file `#jinja2:`
   header (#78), each with a parity test against Salt's source; and the
   Salt release that added each state function / argument in hover,
-  completion and a Hint (#79, `VERSION_ADDED_*`). No open issues.
+  completion and a Hint (#79, `VERSION_ADDED_*`). Since then on `develop`
+  (unreleased): pinned to v3006.31 / v3008.6 (#80) -- no `salt/states`
+  change; `path_join` drops leading `..` like Salt's (CVE-2026-47799).
+  No open issues.
 - **Before that:** v0.14.0: the
   preview's template variables section -- the values a `map.jinja` ends up
   with, after the rendered output (#65, graduated from

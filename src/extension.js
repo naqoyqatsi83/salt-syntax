@@ -13,8 +13,8 @@ const path = require('path');
 // module/function list" section for the full methodology and how to
 // regenerate either one against a newer tag.
 
-// All 128 of Salt's official state modules that exist in v3008.3 (the latest
-// stable release as of writing) -- docs.saltproject.io/en/latest/ref/states/all
+// All 128 of Salt's official state modules that exist in v3008.3 (salt/states
+// unchanged through v3008.6, the latest stable release as of writing, #80) -- docs.saltproject.io/en/latest/ref/states/all
 // lists 131, but 3 (dnfmodule, postgres_default_privileges, python) only exist
 // on the unreleased master branch, and pkg on master also has 2 extra functions
 // (trusted/untrusted) not yet in any release; this list deliberately excludes
@@ -165,8 +165,8 @@ const MODULE_FUNCTIONS_3008 = {
 };
 
 // Salt 3006.x's state module/function set -- extracted the same way, from
-// salt/states/*.py at tag v3006.28 (the latest 3006.x release as of
-// writing). Same name-first-parameter rule as MODULE_FUNCTIONS_3008, with
+// salt/states/*.py at tag v3006.28 (salt/states unchanged through v3006.31,
+// the latest 3006.x release as of writing, #80). Same name-first-parameter rule as MODULE_FUNCTIONS_3008, with
 // two additions specific to this extraction (both hand-verified, see
 // AGENTS.md):
 //   1. A function whose first parameter isn't literally `name` still
