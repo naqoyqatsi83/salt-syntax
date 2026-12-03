@@ -36,17 +36,18 @@ rest of this file stays current.
 - **Before starting:** `git fetch` and compare every branch you'll touch
   with `origin` -- work goes on from more than one machine, and a stale
   clone once had a session fix and build from a branch 70 commits behind.
-- **Where things stand:** `develop` and `main` are at `v0.15.0`, pinned
-  to Salt v3006.28 / v3008.3 (#76): preview profiles, named answer sets
-  shared by every file (#73); the preview reading YAML with Salt's loader
-  (#74), Salt's `list` test / `odict` / `show_full_context` (#75),
-  3006.28's exact-first `filter_by` (#77) and Salt's per-file `#jinja2:`
-  header (#78), each with a parity test against Salt's source; and the
-  Salt release that added each state function / argument in hover,
-  completion and a Hint (#79, `VERSION_ADDED_*`). Since then on `develop`
-  (unreleased): pinned to v3006.31 / v3008.6 (#80) -- no `salt/states`
-  change; `path_join` drops leading `..` like Salt's (CVE-2026-47799).
-  No open issues.
+- **Where things stand:** `develop` and `main` are at `v0.15.1`, pinned
+  to Salt v3006.31 / v3008.6 (#80: no `salt/states` change since
+  3006.28 / 3008.3; `path_join` drops leading `..` like Salt's,
+  CVE-2026-47799). No open issues.
+- **Before that:** v0.15.0, pinned to v3006.28 / v3008.3 (#76): preview
+  profiles, named answer sets shared by every file (#73); the preview
+  reading YAML with Salt's loader (#74), Salt's `list` test / `odict` /
+  `show_full_context` (#75), 3006.28's exact-first `filter_by` (#77) and
+  Salt's per-file `#jinja2:` header (#78), each with a parity test
+  against Salt's source; and the Salt release that added each state
+  function / argument in hover, completion and a Hint (#79,
+  `VERSION_ADDED_*`).
 - **Before that:** v0.14.0: the
   preview's template variables section -- the values a `map.jinja` ends up
   with, after the rendered output (#65, graduated from

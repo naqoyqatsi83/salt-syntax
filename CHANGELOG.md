@@ -12,6 +12,8 @@ section in [AGENTS.md](AGENTS.md) for how work flows from issue to
 Changes land here as they're merged to `develop`, then move under a
 version heading when that state gets tagged and merged to `main`.
 
+## [0.15.1] - 2026-12-03
+
 ### Changed
 - Pinned to Salt **3006.31** / **3008.6**. No state module changed since
   3006.28 / 3008.3, so completion, hover and checks stay as they were; the
