@@ -85,7 +85,16 @@ rest of this file stays current.
   `docs/design/jinja-render-preview.md`.
 - **Identity:** commit, tag, and release only as the one identity this
   repo's history already uses — never introduce any other name or handle
-  into a commit, issue, or release here.
+  into a commit, issue, or release here. That's the GitHub noreply
+  address, with every date in UTC: commit and tag with `TZ=UTC` set, so
+  no local time zone gets into the history. No personal details (home
+  paths, hostnames, other addresses) in commits, issues or releases.
+- **History rewritten 2026-12-03:** the repo was recreated from a
+  rewritten history (noreply address, UTC dates; same files and
+  timestamps), issues and releases re-created with the same numbers and
+  tags. A clone from before that has the old history: don't push or pull
+  from it -- re-clone, or `git fetch --tags --force --prune` and
+  `git reset --hard origin/develop` on each branch.
 - **Release habits:**
   - Bump `package.json`'s version before cutting an RC tag.
   - Delete RC tags once the final release they led up to is tagged.
